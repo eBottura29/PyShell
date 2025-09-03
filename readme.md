@@ -13,10 +13,6 @@ To install PyShell, follow these steps:
    ```bash
    git clone https://github.com/eBottura29/PyShell
    ```
-2. Navigate into the cloned directory:
-   ```bash
-   cd minishell
-   ```
 
 ## 🚀 Features
 
